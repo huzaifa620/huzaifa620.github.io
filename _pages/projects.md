@@ -7,7 +7,7 @@ nav_order: 3
 ---
 
 <h2>2026: 5 apps built, all 5 live in the stores</h2>
-<p>Eight live store releases and two more submissions in review. These are client and employer products, so
+<p>Nine live store releases and one more submission in review. These are client and employer products, so
 the code is private; the links go to the live apps.</p>
 
 <div class="project0">
@@ -101,13 +101,14 @@ the code is private; the links go to the live apps.</p>
       <span class="timeline">Oct 2026 – Present &middot; Freelance</span>
     </div>
     <p>
-      <b>Live on the App Store; Android in review.</b> Sole engineer on the <b>FastAPI/PostgreSQL/Celery</b> API (row-level security per landlord), the
+      <b>Live on the App Store and Google Play.</b> Sole engineer on the <b>FastAPI/PostgreSQL/Celery</b> API (row-level security per landlord), the
       <b>React</b> web dashboard and admin console, and the <b>Expo</b> mobile app (Face ID sign-in, push notifications, iPad support), all generated from one
       OpenAPI contract. <b>Stripe</b> subscription billing, <b>Twilio</b> SMS and WhatsApp, admin MFA and Sentry. Deployed on <b>AWS</b> (CDK, EC2, CloudFront)
       with automated staging-to-production deploys, nightly backups and a tested restore.
     </p>
     <a href="https://www.propertkt.com" target="_blank" rel="noopener noreferrer"><button>Website</button></a>
     <a href="https://apps.apple.com/app/propertkt/id6837506452" target="_blank" rel="noopener noreferrer" style="margin-left: 1rem;"><button>App Store</button></a>
+    <a href="https://play.google.com/store/apps/details?id=com.propertkt.app" target="_blank" rel="noopener noreferrer" style="margin-left: 1rem;"><button>Google Play</button></a>
   </div>
 </div>
 
